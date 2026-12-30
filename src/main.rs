@@ -3552,6 +3552,7 @@ mod tests {
     fn shortcut_range_rejects_overlap_duplicates_empty_keys_and_manual_conflicts() {
         let mut state = AppState {
             bind_mode: BindMode::ActiveApplication,
+            dynamic_toggle_modifiers: vec!["ctrl".into(), "alt".into()],
             ..Default::default()
         };
         assert!(plan_dynamic_hotkeys(&state).is_ok());
